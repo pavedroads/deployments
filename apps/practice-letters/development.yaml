@@ -1,0 +1,17 @@
+apiVersion: pavedroads.dev/v1
+kind: Cell
+app: practice-letters
+environment: development
+version: v1.0.0
+image: sha256:6941ca53fb90f6d71ffaf3a9eb7f6abb9aadbff2f411ca7cbe071c4690e21c94
+record: R-1007
+owner: checkout
+tier: low
+data: internal
+components:
+  api:
+    type: api 3.1.0
+    secrets: [PARTNER_KEY]
+    objectives: {availability: 99%, within: 1 s}
+    copies: 1
+    size: small
