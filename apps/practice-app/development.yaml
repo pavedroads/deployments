@@ -4,7 +4,7 @@ app: practice-app
 environment: development
 version: v1.0.0
 image: sha256:2f8f9ef6914c4e3a4cb2302c72fc5fa888e5848ac9c2f93a2499bdda96957b3d
-record: R-1
+record: none
 owner: platform
 tier: low
 data: internal
