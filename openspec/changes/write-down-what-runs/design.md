@@ -2,20 +2,20 @@
 
 ## Context
 
-Three meet in this repository: Pave writes, people read and say yes, and the clusters follow. A merge here is the first lock in front of production, and `clusters/last-check` is the second.
+Three meet in this repository: Pave writes, people read and say yes, and the clusters follow. A merge here is the first lock in front of production, and `platform-clusters/last-check` is the second.
 
 The file for refunds in production exists as an example, 35 lines. The program that makes it was tried on the example apps: the same input gives the same letters. On 25 December a file in this form became running programs in a real cluster within seven seconds. On GitHub we tried the check `approval` with a workflow in the place of the App. Pave itself does not exist yet.
 
 ## Goals / Non-Goals
 
 - **Goals:** whoever says yes sees everything that will change. Whoever asks a year later finds it.
-- **Non-Goals:** what a file holds (`specs/cell-file`), who must say yes (`guardrails/approval`), how a cluster follows (`clusters/delivery`), how calls are shared out (`pave/releases`).
+- **Non-Goals:** what a file holds (`specs/cell-file`), who must say yes (`security-guardrails/approval`), how a cluster follows (`platform-clusters/delivery`), how calls are shared out (`platform-pave/releases`).
 
 ## Decisions
 
 **A repository of its own.** In an app's repository its team can write. Here nobody can, so one look at the rights is enough. Looked at: a folder in each app, where a team could change production past Pave. And a branch for each environment: branches drift apart, and a merge between them carries more than anybody sees.
 
-**Git holds the cell file and not OpenRiti's objects.** For refunds those are about 30 objects with more than 2,000 lines. Nobody would read them, and a second truth could hide there. The cell maker in the platform cluster makes them from the cell file (`clusters/delivery`). Looked at: both side by side, as many do. Then somebody has to prove, each time, that the two say the same.
+**Git holds the cell file and not OpenRiti's objects.** For refunds those are about 30 objects with more than 2,000 lines. Nobody would read them, and a second truth could hide there. The cell maker in the platform cluster makes them from the cell file (`platform-clusters/delivery`). Looked at: both side by side, as many do. Then somebody has to prove, each time, that the two say the same.
 
 **A folder for each app, a file for each place.** So the history of one file is the story of one app in one place, and two apps never wait for each other's merge.
 
@@ -33,7 +33,7 @@ The file for refunds in production exists as an example, 35 lines. The program t
 - [Everybody can read here which version runs, with which partner] → This is a demo with invented apps. At work the repository is private.
 - [An owner of the organisation can switch the rule off] → The hourly check puts it back and tells Security (`org/github-settings`), and a change that is not Pave's is told within a minute. The check on the approval machine tells it, so also while Pave is down. Production still asks for the permit.
 - [GitHub is down] → Nothing new goes out. What runs goes on, and one person can go back by hand.
-- [Pave is down] → The two owners, one from Platform and one from Security, open and merge the file together, with the check and the permit of the approval machine. Nobody moves calls by steps then: the new version gets all of them once it is healthy (`clusters/delivery`). Pave later finds a change that is not its own, and the record says why.
+- [Pave is down] → The two owners, one from Platform and one from Security, open and merge the file together, with the check and the permit of the approval machine. Nobody moves calls by steps then: the new version gets all of them once it is healthy (`platform-clusters/delivery`). Pave later finds a change that is not its own, and the record says why.
 - [The view on GitHub says one thing and the file another] → The file and the run record count.
 
 ## Not tried yet
