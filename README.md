@@ -1,6 +1,6 @@
 # deployments
 
-What runs where. One file for each app and environment, complete and readable. [Pave](https://github.com/pavedroads/pave) writes them, a pull request for each change, and the history is the log.
+What runs where. One file for each app and environment, complete and readable. [Pave](https://github.com/pavedroads/pave) writes them, a pull request for each change, and the history is the log. What it promises, and how far it is: [the spec](openspec/changes/write-down-what-runs/proposal.md), and [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md).
 
 For everybody who wants to know what runs, since when, and who agreed to it. Nobody needs a right for that.
 
@@ -15,9 +15,9 @@ git clone https://github.com/pavedroads/deployments && cd deployments
 | You want to know | Type |
 |---|---|
 | what runs in production now | `grep -H '^version:' apps/*/production.yaml` |
-| what will change when staging goes to production | `git diff --no-index apps/practice-app/production.yaml apps/practice-app/staging.yaml` |
-| what ran at 3 o'clock on a certain night | `git show "$(git rev-list -1 --before='2027-01-15T03:00:00Z' main)":apps/practice-app/production.yaml` |
-| every change of one app in production, with who asked and who agreed | `git log -p apps/practice-app/production.yaml` |
+| what will change when staging goes to production | `git diff --no-index apps/refunds/production.yaml apps/refunds/staging.yaml` |
+| what ran at a certain minute, here 7 o'clock on 25 December 2026 | `git show "$(git rev-list -1 --before='2026-12-25T07:00:00Z' main)":apps/refunds/production.yaml` |
+| every change of one app in production, with who asked and who agreed | `git log -p apps/refunds/production.yaml` |
 | the last change at all | `git log -1 --stat` |
 
 `record` names the run record that brought the version. `pave why <app>` shows it, from the question to the last step. `none` means that the owners brought it in without Pave: Pave was down, or it did not exist yet.
@@ -48,9 +48,13 @@ A secret stands here by its name only. Its value never comes near Git.
 
 Nothing here has a version or a package: `main` is what counts. Nothing here runs with a right to write.
 
+**Not there yet:** the yes of a real person. So far invented people have said yes to production, and each merge says so with the word "rehearsal".
+
 ## The practice apps
 
-`practice-app` and `practice-caller` are ours, not a team's. A release of them goes out and back whenever we want to see that this still works. Their first files were written by hand, before Pave could.
+`practice-letters` is there to try things out. Whatever we do with it disturbs no team.
+
+Nothing runs behind the files of `practice-app` and `practice-caller` any more. Both apps ended on 25 December 2026, and the pull request that takes their files away waits for a yes.
 
 ## Where the rest is written
 
