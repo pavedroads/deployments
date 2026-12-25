@@ -1,0 +1,10 @@
+# Nothing private, no open workflow, no broken link, and every cell file as the contract in `specs` says.
+name: ci
+on:
+  pull_request:
+  push: {branches: [main]}
+permissions: {}
+jobs:
+  repository:
+    uses: pavedroads/workflows/.github/workflows/repository.yml@v1.0.0
+    permissions: {contents: read}
