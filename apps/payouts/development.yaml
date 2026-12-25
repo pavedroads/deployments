@@ -3,8 +3,8 @@ kind: Cell
 app: payouts
 environment: development
 version: v1.1.0
-image: sha256:40971fc5ca165e751766a54a4b91e4148b1e134d2ba44f3b5225e913dc3c5694
-record: R-1145
+image: sha256:d0a9846f971df3724467a8bb863dd0d0aab97637112aeb8d47ca751b24a7fa2a
+record: R-1174
 owner: settlement
 tier: critical
 data: confidential
