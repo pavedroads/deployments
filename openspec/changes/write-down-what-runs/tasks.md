@@ -4,7 +4,7 @@
 
 - [ ] 1.1 Together with task 1.1 of `guardrails`: in a test repository one App opens a pull request, and a second one sets `approval`. The test merges without the check and is refused, then with it, and it goes
 - [ ] 1.2 Together with task 1.4 of `guardrails`: a workflow sets a check with the same name. The test shows that GitHub still refuses the merge. If GitHub accepts it, stop here and tell Security
-- [ ] 1.3 Together with task 1.4 of `pave`: with the right that `org/settings/apps.yaml` gives it, the App `pave` writes under way, live and failed for one commit into GitHub's view of deployments. The test reads the same back
+- [x] 1.3 Together with task 1.4 of `pave`: with the right that `org/settings/apps.yaml` gives it, the App `pave` writes under way, live and failed for one commit into GitHub's view of deployments. The test reads the same back
 - [ ] 1.4 Measure the time from a merge in an app to a merged file for development, 20 times, with our own check `repository.yml` in between, because `approval` waits for it. Done when the slowest one is compared with two minutes. If it is slower, `pave/github-link` asks more often after a merge
 
 ## 2. The repository
