@@ -5,7 +5,6 @@ environment: staging
 version: v1.0.0
 image: sha256:d4d8e6c969f36883913d9a3a17d757145c71db31f7aeb2699f8f2051acf3c917
 record: R-1242
-paused: R-1240
 owner: checkout
 tier: low
 data: internal
