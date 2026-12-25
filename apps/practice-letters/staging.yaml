@@ -3,8 +3,8 @@ kind: Cell
 app: practice-letters
 environment: staging
 version: v1.0.0
-image: sha256:d4d8e6c969f36883913d9a3a17d757145c71db31f7aeb2699f8f2051acf3c917
-record: R-1242
+image: sha256:fb987426cb75f9d2c58f99338c5fdcedc3e99682af8127c5e134a21940fabb87
+record: R-1265
 owner: checkout
 tier: low
 data: internal
