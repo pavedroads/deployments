@@ -3,14 +3,33 @@ kind: Cell
 app: payments
 environment: development
 version: v1.0.0
-image: sha256:d3cc38e865e738743b77836341e05e33e71794ccbb0bc41524c242c0d3f35ac0
-record: R-1019
+image: sha256:331967e228747a9ef5bcf5d2f69078f58f46e313402ff936549a2790d336f13f
+record: R-1040
 owner: checkout
 tier: critical
 data: confidential
 components:
   api:
     type: api 3.1.0
-    objectives: {availability: 99.9%, within: 1 s}
+    openTo: {public: [pay], merchant-app: [read], refunds: [read]}
+    calls: [partner/card-processor]
+    uses: [db, payment-made]
+    settings: {FEE_PER_THOUSAND: 14, FEE_FIXED: 5}
+    secrets: [CARD_PROCESSOR_KEY]
+    objectives: {availability: 99.9%, within: 500 ms}
     copies: 1
     size: small
+  recorder:
+    type: worker 2.0.4
+    calls: [ledger]
+    uses: [payment-made]
+    objectives: {within: 1 minute}
+    copies: 1
+    size: small
+resources:
+  db:
+    type: database 1.6.2
+    keep: 5 years
+    size: small
+  payment-made:
+    type: topic 1.2.0
