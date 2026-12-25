@@ -3,14 +3,27 @@ kind: Cell
 app: ledger
 environment: staging
 version: v1.0.0
-image: sha256:7ca1beb5a145ed866c5e94133c5e5c854796ce2cc62413ffd732b3d150b4b978
-record: R-1009
+image: sha256:2f9c0d8171e53e85dde293ca2cab2850227a94882855ff8823c514d293a43e83
+record: R-1022
 owner: settlement
 tier: critical
 data: confidential
 components:
   api:
     type: api 3.1.0
-    objectives: {availability: 99.9%, within: 1 s}
+    openTo: {payments: [write], refunds: [write], payouts: [read, write]}
+    uses: [db]
+    objectives: {availability: 99.9%, within: 250 ms}
     copies: 1
+    size: small
+  daily-check:
+    type: job 1.3.0
+    schedule: 0 6 * * 1-5
+    uses: [db]
+    objectives: {within: 30 minutes}
+    size: small
+resources:
+  db:
+    type: database 1.6.2
+    keep: 5 years
     size: small
