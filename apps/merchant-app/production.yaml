@@ -1,0 +1,16 @@
+apiVersion: pavedroads.dev/v1
+kind: Cell
+app: merchant-app
+environment: production
+version: v1.0.0
+image: sha256:8b5798126c0bd85f50227afdc97a8292ad50bd44efb9900af1ecd4c4b628e757
+record: R-1052
+owner: merchants
+tier: critical
+data: confidential
+components:
+  web:
+    type: web 3.1.0
+    objectives: {availability: 99.9%, within: 2.5 s}
+    copies: 2
+    size: small
