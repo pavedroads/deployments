@@ -5,6 +5,7 @@ environment: development
 version: v1.0.0
 image: sha256:a166e7e8e40c3350c58f0a7657b0211671642b1f3e112c78970252ab26112890
 record: R-1213
+paused: R-1216
 owner: checkout
 tier: low
 data: internal
