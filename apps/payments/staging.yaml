@@ -3,8 +3,8 @@ kind: Cell
 app: payments
 environment: staging
 version: v1.0.1
-image: sha256:1a7267a95b2967c3b765e228069a767bb088863544b8ce594b08fd327b558e76
-record: R-1171
+image: sha256:aac556de5816d1e56aee64a27931d49ac9e76274a5851702ca8654a34063ef92
+record: R-1275
 owner: checkout
 tier: critical
 data: confidential
@@ -32,4 +32,4 @@ resources:
     keep: 5 years
     size: small
   payment-made:
-    type: topic 1.2.0
+    type: topic 1.3.0
