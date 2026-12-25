@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: payouts
 environment: development
-version: v1.0.0
-image: sha256:0d6b327c3d537c2a3ca64757468f5f264499aeca0d9b5410e19c489fbd6a1cee
-record: R-1041
+version: v1.1.0
+image: sha256:40971fc5ca165e751766a54a4b91e4148b1e134d2ba44f3b5225e913dc3c5694
+record: R-1145
 owner: settlement
 tier: critical
 data: confidential
@@ -12,6 +12,7 @@ components:
   api:
     type: api 3.1.0
     openTo: {merchant-app: [read]}
+    calls: [ledger]
     uses: [db]
     objectives: {availability: 99.9%, within: 1 s}
     copies: 1
