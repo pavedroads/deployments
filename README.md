@@ -8,6 +8,8 @@ For everybody who wants to know what runs, since when, and who agreed to it. Nob
 
 `apps/<app>/<environment>.yaml` holds every value with which an app runs in `development`, `staging` or `production`. No file means that the app is not there. Previews of a pull request have none.
 
+`<app>` is the app's own name, such as `payments`. It never changes, whatever its repository on GitHub is called.
+
 ```sh
 git clone https://github.com/pavedroads/deployments && cd deployments
 ```
