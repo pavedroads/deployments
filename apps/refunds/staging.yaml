@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: refunds
 environment: staging
-version: v1.2.1
-image: sha256:41c45159ca0df2b02cd3de0c713d38f759025dbe66b679878653f5b741fd41a0
-record: R-1215
+version: v1.2.2
+image: sha256:376a561a448e4eb55ebc8e1fc83da6b46738d08b4f958c9f6e0d456063cbc2e4
+record: R-1276
 owner: checkout
 tier: critical
 data: confidential
@@ -33,4 +33,4 @@ resources:
     keep: 5 years
     size: small
   refund-asked:
-    type: topic 1.2.0
+    type: topic 1.3.0
