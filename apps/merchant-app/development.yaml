@@ -2,15 +2,32 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: merchant-app
 environment: development
-version: v1.0.0
-image: sha256:8b5798126c0bd85f50227afdc97a8292ad50bd44efb9900af1ecd4c4b628e757
-record: R-1015
+version: v1.0.1
+image: sha256:bc62a05f44fc3f020d6d483cce942c9bfbde6de2fa4e44fc6db2a95095416629
+record: R-1072
 owner: merchants
 tier: critical
 data: confidential
 components:
   web:
     type: web 3.1.0
+    openTo: [public]
+    calls: [payments, refunds, payouts, partner/identity-check]
+    uses: [db]
+    secrets: [IDENTITY_CHECK_KEY]
     objectives: {availability: 99.9%, within: 2.5 s}
     copies: 1
+    size: small
+  assistant:
+    type: api 3.1.0
+    openTo: {agents: [read]}
+    calls: [payments, refunds, payouts]
+    uses: [db]
+    objectives: {availability: 99.5%, within: 1 s}
+    copies: 1
+    size: small
+resources:
+  db:
+    type: database 1.6.2
+    keep: 5 years
     size: small
