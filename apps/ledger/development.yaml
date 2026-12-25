@@ -3,8 +3,8 @@ kind: Cell
 app: ledger
 environment: development
 version: v1.0.1
-image: sha256:5cf44a6f3019bb035cb8a941f7cb0d0e5e68fa4aad094c4fa0a917cfb8164410
-record: R-1273
+image: sha256:88784884adf6ec44fb07240bb7865f917a2c288df8e3818a48bf80a28ce92a39
+record: R-1283
 owner: settlement
 tier: critical
 data: confidential
