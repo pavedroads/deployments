@@ -5,6 +5,7 @@ environment: development
 version: v1.0.0
 image: sha256:3250eb77139b88d1f50e89b3706334947dfdc8a8eb66aae9536c2c8aede7fa40
 record: R-1198
+paused: R-1207
 owner: checkout
 tier: low
 data: internal
