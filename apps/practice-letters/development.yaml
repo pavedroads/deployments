@@ -15,4 +15,3 @@ components:
     objectives: {availability: 99%, within: 1 s}
     copies: 1
     size: small
-    paused: R-1179
