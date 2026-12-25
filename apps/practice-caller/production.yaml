@@ -4,7 +4,7 @@ app: practice-caller
 environment: production
 version: v1.0.0
 image: sha256:d309afb2c6e37377d3ae5ee05c5d56c131b9d6c796db88be06f443ef8bc3598c
-record: R-1
+record: none
 owner: platform
 tier: low
 data: internal

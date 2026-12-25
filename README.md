@@ -20,7 +20,7 @@ git clone https://github.com/pavedroads/deployments && cd deployments
 | every change of one app in production, with who asked and who agreed | `git log -p apps/practice-app/production.yaml` |
 | the last change at all | `git log -1 --stat` |
 
-`record` names the run record that brought the version. `pave why <app>` shows it, from the question to the last step. `none` means that two owners brought it in while Pave was down.
+`record` names the run record that brought the version. `pave why <app>` shows it, from the question to the last step. `none` means that the owners brought it in without Pave: Pave was down, or it did not exist yet.
 
 `version` says what should run. While a release moves its calls step by step, the version before still answers a part of them: `pave release status <app>` shows how many.
 
