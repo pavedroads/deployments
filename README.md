@@ -55,3 +55,5 @@ Nothing here has a version or a package: `main` is what counts. Nothing here run
 ## Where the rest is written
 
 [What this repository promises](openspec/changes/write-down-what-runs/proposal.md), [how](openspec/changes/write-down-what-runs/design.md), [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md). The form of a file is the contract [`cell-file`](https://github.com/pavedroads/specs/tree/main/contracts/cell-file). Licence: [MIT](LICENSE).
+
+<!-- A trial: this line comes in only with a yes. -->
