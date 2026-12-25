@@ -3,8 +3,8 @@ kind: Cell
 app: payments
 environment: development
 version: v1.0.1
-image: sha256:0da000775a5e8cd7a3247cd0a3c6f87679332d24af08a49e4da538c05e373265
-record: R-1124
+image: sha256:1a7267a95b2967c3b765e228069a767bb088863544b8ce594b08fd327b558e76
+record: R-1171
 owner: checkout
 tier: critical
 data: confidential
