@@ -26,7 +26,6 @@ components:
     objectives: {within: 1 minute}
     copies: 2
     size: small
-    paused: R-1218
 resources:
   db:
     type: database 1.6.2
