@@ -3,8 +3,8 @@ kind: Cell
 app: payouts
 environment: development
 version: v1.1.0
-image: sha256:d0a9846f971df3724467a8bb863dd0d0aab97637112aeb8d47ca751b24a7fa2a
-record: R-1174
+image: sha256:8661b3345c9ad8201578ea96f8296bb61850d52ef1bd0f6bf3325778b808963c
+record: R-1277
 owner: settlement
 tier: critical
 data: confidential
@@ -38,5 +38,5 @@ resources:
     keep: 5 years
     size: small
   files:
-    type: files 1.1.0
+    type: files 1.1.1
     keep: 5 years
