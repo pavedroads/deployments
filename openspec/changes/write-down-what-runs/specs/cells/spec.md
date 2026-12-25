@@ -8,7 +8,7 @@ One place that says what runs where: which files are here, who can write them, a
 
 ### Requirement: One file for each app and place
 
-An app that runs in an environment SHALL have the file `apps/<app>/<environment>.yaml`, for development, staging and production. No file means that it is not there. A preview has none (`workflows/previews`).
+An app that runs in an environment SHALL have the file `apps/<app>/<environment>.yaml`, for development, staging and production. No file means that it is not there. A preview has none (`platform-workflows/previews`).
 
 #### Scenario: What runs in production
 
@@ -56,7 +56,7 @@ A file SHALL be taken out only by the change that belongs to `pave app retire`, 
 
 ### Requirement: Nothing here helps a thief
 
-Beside the cell files the repository SHALL hold only a README, the licence, these specs, and two files that every repository has: the check (`workflows/app-build`) and the settings for updates (`org/dependency-updates`). Nothing here runs with a right to write. A secret stands here by its name, never by its value. No file holds a customer's data.
+Beside the cell files the repository SHALL hold only a README, the licence, these specs, and two files that every repository has: the check (`platform-workflows/app-build`) and the settings for updates (`org/dependency-updates`). Nothing here runs with a right to write. A secret stands here by its name, never by its value. No file holds a customer's data.
 
 #### Scenario: Somebody copies everything
 

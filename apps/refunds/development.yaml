@@ -2,9 +2,9 @@ apiVersion: pavedroads.dev/v1
 kind: Cell
 app: refunds
 environment: development
-version: v1.0.0
-image: sha256:08a9eed16e43aee933ae672d7ad40246ded8a9bc27a00d28bdd22609c2e5adf3
-record: R-1063
+version: v1.2.2
+image: sha256:fa31c11adc76981f8a59a543eb140bc63cd5ba5739972e7409a45b09473849bb
+record: R-1287
 owner: checkout
 tier: critical
 data: confidential
@@ -14,7 +14,7 @@ components:
     openTo: {merchant-app: [ask, read], partner/card-processor: [reply]}
     calls: [payments]
     uses: [db, refund-asked]
-    settings: {REFUND_WINDOW_DAYS: 90}
+    settings: {REFUND_WINDOW_DAYS: 120}
     secrets: [CARD_PROCESSOR_KEY]
     objectives: {availability: 99.9%, within: 500 ms}
     copies: 1
@@ -33,4 +33,4 @@ resources:
     keep: 5 years
     size: small
   refund-asked:
-    type: topic 1.2.0
+    type: topic 1.3.0
