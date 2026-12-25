@@ -15,9 +15,9 @@ git clone https://github.com/pavedroads/deployments && cd deployments
 | You want to know | Type |
 |---|---|
 | what runs in production now | `grep -H '^version:' apps/*/production.yaml` |
-| what will change when staging goes to production | `git diff --no-index apps/practice-app/production.yaml apps/practice-app/staging.yaml` |
-| what ran at 3 o'clock on a certain night | `git show "$(git rev-list -1 --before='2027-01-15T03:00:00Z' main)":apps/practice-app/production.yaml` |
-| every change of one app in production, with who asked and who agreed | `git log -p apps/practice-app/production.yaml` |
+| what will change when staging goes to production | `git diff --no-index apps/ledger/production.yaml apps/ledger/staging.yaml` |
+| what ran at 3 o'clock on a certain night | `git show "$(git rev-list -1 --before='2027-01-15T03:00:00Z' main)":apps/ledger/production.yaml` |
+| every change of one app in production, with who asked and who agreed | `git log -p apps/ledger/production.yaml` |
 | the last change at all | `git log -1 --stat` |
 
 `record` names the run record that brought the version. `pave why <app>` shows it, from the question to the last step. `none` means that the owners brought it in without Pave: Pave was down, or it did not exist yet.
@@ -48,9 +48,9 @@ A secret stands here by its name only. Its value never comes near Git.
 
 Nothing here has a version or a package: `main` is what counts. Nothing here runs with a right to write.
 
-## The practice apps
+## The practice app
 
-`practice-app` and `practice-caller` are ours, not a team's. A release of them goes out and back whenever we want to see that this still works. Their first files were written by hand, before Pave could.
+`practice-letters` is made up, and anybody of ours tries things there. It came here the same way as every other app.
 
 ## Where the rest is written
 
