@@ -3,8 +3,8 @@ kind: Cell
 app: merchant-app
 environment: staging
 version: v1.0.2
-image: sha256:c54ff3b22f452baa725560bfe9e50b273ee43f7daa2da7ab9191bc959e63efa4
-record: R-1297
+image: sha256:e29f45dcf9440de69c61c31236cb7616dbef3e092275f4af9f4c784c60355497
+record: R-1320
 owner: merchants
 tier: critical
 data: confidential
