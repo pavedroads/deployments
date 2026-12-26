@@ -3,8 +3,8 @@ kind: Cell
 app: refunds
 environment: development
 version: v1.2.2
-image: sha256:37f0fca343d4116564840e26072cf5f43c2015a751d308c3e3998b84fd027f56
-record: R-1296
+image: sha256:685ddc7044350506e85b64d9770f1fff02ebf56f25ebb33a4fd78260300d79ae
+record: R-1317
 owner: checkout
 tier: critical
 data: confidential
