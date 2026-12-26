@@ -6,5 +6,5 @@ on:
 permissions: {}
 jobs:
   repository:
-    uses: pavedroads/platform-workflows/.github/workflows/repository.yml@v1.3.0
+    uses: pavedroads/platform-workflows/.github/workflows/repository.yml@v1.3.2
     permissions: {contents: read}

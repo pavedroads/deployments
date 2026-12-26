@@ -27,7 +27,7 @@ None. This is the first change.
 
 ## Impact
 
-- `platform-pave/releases` and `platform-pave/github-link` write here. `platform-clusters/delivery` follows it. `security-guardrails/approval` sets the check.
+- `platform-cli/releases` and `platform-cli/github-link` write here. `platform-clusters/delivery` follows it. `security-guardrails/approval` sets the check.
 - It leans on `specs/cell-file` for the form of a file and on `org/github-settings` for the rule on main and the rights of the App `pave`.
 - Nobody in a team works in this repository. They read it, and change `app.yaml`.
 - Public in the demo, private at work.

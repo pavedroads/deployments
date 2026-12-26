@@ -9,7 +9,7 @@ The file for refunds in production exists as an example, 35 lines. The program t
 ## Goals / Non-Goals
 
 - **Goals:** whoever says yes sees everything that will change. Whoever asks a year later finds it.
-- **Non-Goals:** what a file holds (`specs/cell-file`), who must say yes (`security-guardrails/approval`), how a cluster follows (`platform-clusters/delivery`), how calls are shared out (`platform-pave/releases`).
+- **Non-Goals:** what a file holds (`specs/cell-file`), who must say yes (`security-guardrails/approval`), how a cluster follows (`platform-clusters/delivery`), how calls are shared out (`platform-cli/releases`).
 
 ## Decisions
 

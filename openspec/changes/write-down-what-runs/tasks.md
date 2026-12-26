@@ -6,9 +6,9 @@
   - Seen on 25 December, here and not in a test repository: as long as `approval` was missing, GitHub refused seven ways into `main`, for an owner and for the App `pave` alike. With the check of `pave-approval` Pave merged.
 - [ ] 1.2 Together with task 1.4 of `security-guardrails`: a workflow sets a check with the same name. The test shows that GitHub still refuses the merge. If GitHub accepts it, stop here and tell Security
   - Seen on 25 December: a status called `approval` that an owner set by hand did not count, and GitHub refused the merge three times. Open: the same from a workflow.
-- [x] 1.3 Together with task 1.4 of `platform-pave`: with the right that `org/settings/apps.yaml` gives it, the App `pave` writes under way, live and failed for one commit into GitHub's view of deployments. The test reads the same back
+- [x] 1.3 Together with task 1.4 of `platform-cli`: with the right that `org/settings/apps.yaml` gives it, the App `pave` writes under way, live and failed for one commit into GitHub's view of deployments. The test reads the same back
   - Seen on 25 December, read back from GitHub for one commit of `refunds` (177444c): under way and live in staging, under way and failed in production.
-- [ ] 1.4 Measure the time from a merge in an app to a merged file for development, 20 times, with our own check `repository.yml` in between, because `approval` waits for it. Done when the slowest one is compared with two minutes. If it is slower, `platform-pave/github-link` asks more often after a merge
+- [ ] 1.4 Measure the time from a merge in an app to a merged file for development, 20 times, with our own check `repository.yml` in between, because `approval` waits for it. Done when the slowest one is compared with two minutes. If it is slower, `platform-cli/github-link` asks more often after a merge
   - Open: not measured twenty times yet.
 
 ## 2. The repository
@@ -16,7 +16,7 @@
 - [ ] 2.1 README, licence, the check that every repository has (`platform-workflows/app-build`), and the rule for main. The test tries to write with the account of an engineer, an approver, somebody from Platform and a workflow, and all four are refused
   - Seen on 25 December: README, licence, check and rule are there, and GitHub refused an owner and the App `pave` each way of writing to `main`. Open: the same as an engineer, an approver and somebody from Platform. They are invented, and have no account on GitHub.
 - [x] 2.2 No block for images in the settings of Dependabot here. A check shows that the file from `org/dependency-updates` leaves it out
-  - Seen on 25 December: the file here names our pipeline and nothing else. A test in `platform-pave` adds the block for images, and sees Pave take it out again.
+  - Seen on 25 December: the file here names our pipeline and nothing else. A test in `platform-cli` adds the block for images, and sees Pave take it out again.
 - [ ] 2.3 The files of the five example apps for all three places, made by Pave. The test makes them twice and compares them letter for letter, also with the example of refunds
   - Open: Pave made the files of all five apps for all three places. Nobody has made them twice, or compared them with the example.
 - [ ] 2.4 A change that is not Pave's, together with task 7.2 of `platform-clusters`. In the test an owner switches the rule off and changes a file, and Security knows it within a minute, also while Pave is off
