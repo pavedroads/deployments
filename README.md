@@ -60,4 +60,4 @@ The two before it, `practice-app` and `practice-caller`, ended on 25 December 20
 
 ## Where the rest is written
 
-[What this repository promises](openspec/changes/write-down-what-runs/proposal.md), [how](openspec/changes/write-down-what-runs/design.md), [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md). The form of a file is the contract [`cell-file`](https://github.com/pavedroads/specs/tree/main/contracts/cell-file). Licence: [MIT](LICENSE).
+[What this repository promises](openspec/changes/write-down-what-runs/proposal.md), [how](openspec/changes/write-down-what-runs/design.md), [what is done and what is not](openspec/changes/write-down-what-runs/tasks.md). The form of a file is the contract [`cell-file`](https://github.com/pavedroads/company-specs/tree/main/contracts/cell-file). Licence: [MIT](LICENSE).
